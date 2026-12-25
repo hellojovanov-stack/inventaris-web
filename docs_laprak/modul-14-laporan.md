@@ -5,4 +5,4 @@
 - Kelas: SE-08-02
 - Repo: https://github.com/hellojovanov-stack/inventaris-web.git
 - Root Directory: inventaris-fe
-- URL Vercel: <URL_VERCEL>
+- URL Vercel: https://vercel.com/project1-3b0e/inventaris-web-jovanov
